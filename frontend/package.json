@@ -1,0 +1,19 @@
+{
+  "name": "test-go-fullstack-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "parcel build src/index.html --dist-dir dist --no-source-maps",
+    "start": "parcel src/index.html --port 3000"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "parcel": "^2.13.3",
+    "typescript": "^5.7.3"
+  }
+}
